@@ -1,0 +1,35 @@
+# --- Raw data (not distributed with this repo) ---
+*.csv
+*.tsv
+gadm41_TUR_shp.zip
+gadm41_TUR_shp/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
